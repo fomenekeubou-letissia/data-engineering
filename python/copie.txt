@@ -1,0 +1,2 @@
+Le SQL sert à interroger des bases de données
+ Je vais apprendre SELECT, WHERE et JOIN
